@@ -1,0 +1,25 @@
+@font-face{font-family:"Chakra Petch";font-weight:700;font-display:swap;src:url(fonts/chakra-petch-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Barlow;font-weight:400;font-display:swap;src:url(fonts/barlow-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Barlow;font-weight:600;font-display:swap;src:url(fonts/barlow-latin-600-normal.woff2) format("woff2")}
+:root{--cyan:#00e1ff;--sky:#00c3ff;--blue:#0a7cff;--deep:#03266b;--ink:#041b4d;--sun:#ffe14a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:#fff;color:var(--ink);color-scheme:light;font:17px/1.6 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Chakra Petch","Trebuchet MS",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,56px)}h2{font-size:clamp(30px,4vw,44px)}h3{font-size:22px}
+p{margin:0 0 1em;max-width:62ch}a{color:inherit}svg{display:block}
+.band{padding:clamp(48px,7vw,96px) max(5vw,18px)}
+.in{max-width:1180px;margin:auto}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;border:0;border-radius:6px;font:600 17px/1.2 Barlow,sans-serif;text-decoration:none;cursor:pointer;background:var(--ink);color:#fff}
+.btn:hover{background:#000}.btn.alt{background:#fff;color:var(--ink)}.btn.alt:hover{background:var(--sun)}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;box-shadow:0 0 0 3px var(--ink)}
+header{position:sticky;top:0;z-index:5;background:var(--ink);color:#fff}
+header .in{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px}
+.logo{display:flex;align-items:center;gap:10px;font:700 19px "Chakra Petch",sans-serif;text-decoration:none}
+.logo svg{width:44px;height:44px;flex:none}
+nav{display:flex;gap:4px}nav a{padding:11px;text-decoration:none;font-weight:600}nav a:hover{color:var(--cyan)}
+footer{background:var(--ink);color:#fff;padding:32px max(5vw,18px)}
+footer .in{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;align-items:center}
+footer a{display:inline-block;padding:10px 0}
+@media(max-width:640px){header .in{flex-wrap:wrap;gap:0 12px}nav{width:100%;margin-left:-11px}.logo{font-size:18px}html{scroll-padding-top:128px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}

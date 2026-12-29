@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>FaLiCreativeStudios</title>
+<meta name="claude:search" content="Web de FaLiCreativeStudios, estudio indie de juegos para Android. Muestra el primer juego en preparación, cómo apuntarse como tester y el contacto. Fondo de franjas cian y azul con el logo como moneda flotando sobre plataformas.">
+<meta name="description" content="Web de FaLiCreativeStudios, estudio indie de juegos para Android. Muestra el primer juego en preparación, cómo apuntarse como tester y el contacto. Fondo de franjas cian y azul con el logo como moneda flotando sobre plataformas."><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="styles.css">
+<style>
+.hero{position:relative;overflow:hidden;background:linear-gradient(171deg,#00b4ff 0 16%,#00c8ff 16% 32%,#00dcff 32% 47%,#1af3ff 47% 62%,#00dcff 62% 100%)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:center;padding:clamp(32px,5vw,64px) 18px clamp(150px,19vw,250px)}
+.hero p{font-size:20px;margin:18px 0 26px;max-width:40ch}.acts{display:flex;flex-wrap:wrap;gap:12px}
+.coin{width:min(100%,400px);aspect-ratio:1;margin:auto;height:auto;animation:f 5s ease-in-out infinite alternate}
+@keyframes f{to{transform:translateY(-14px)}}
+.land{position:absolute;inset:auto 0 0;width:100%;height:clamp(140px,19vw,250px)}
+@media(max-width:640px){.hero .in{grid-template-columns:minmax(0,1fr);gap:28px}.coin{width:220px}}
+</style></head><body id="top"><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<clipPath id="cc"><circle cx="384" cy="384" r="298"/></clipPath>
+<linearGradient id="rim" x1="0" y1="0" x2=".5" y2="1"><stop offset="0" stop-color="#2fa8ff"/><stop offset=".35" stop-color="#00e1ff"/><stop offset="1" stop-color="#0a86ff"/></linearGradient>
+<symbol id="coin" viewBox="26 26 716 716"><circle cx="384" cy="384" r="354" fill="url(#rim)"/><circle cx="384" cy="384" r="306" fill="#0590e6"/>
+<g clip-path="url(#cc)"><path fill="#00c3ff" d="M60 60h660v660H60z"/><path fill="#00dcff" d="M60 110 720 230v90L60 215z"/><path fill="#00f4ff" d="M60 195 720 295v95L60 270z"/><path fill="#00dcff" d="M60 270 720 390v90L60 355z"/><path fill="#00a8ff" d="M60 440 720 545v95L60 530z"/><path fill="#008cff" d="M60 530 720 640v90H60z"/></g>
+<g fill="#fff"><path d="M108 298 552 176 538 234 214 324 366 294 350 350 268 378 332 440 320 506z"/><path d="M378 302 540 252 526 376 456 376 464 328 426 342 390 492 414 502 428 450 504 490 464 636 330 514z"/></g></symbol></defs></svg><header><div class="in"><a class="logo" href="#top"><svg aria-hidden="true"><use href="#coin"/></svg>FaLiCreativeStudios</a>
+<nav aria-label="Principal"><a href="#juegos">Juegos</a><a href="#testers">Testers</a><a href="#estudio">Estudio</a><a href="#contacto">Contacto</a></nav></div></header>
+<main><section class="hero"><div class="in"><div><h1>Juegos indie para Android, hechos por una sola persona</h1>
+<p>El primero está en preparación. Si quieres jugarlo antes que nadie, apúntate como tester.</p>
+<div class="acts"><a class="btn" href="#testers">Quiero ser tester</a><a class="btn alt" href="#juegos">Ver cómo va</a></div></div>
+<svg class="coin" role="img" aria-label="Logo de FaLiCreativeStudios"><use href="#coin"/></svg></div>
+<svg class="land" viewBox="0 0 1440 250" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<path fill="#5fd9ff" d="M0 120 180 60 330 110 520 40 760 120 960 50 1180 115 1330 70 1440 100V250H0z"/>
+<path fill="#1f9dff" d="M0 175 150 125 320 170 560 110 800 175 1010 120 1240 170 1440 130V250H0z"/>
+<path fill="#fff" d="M0 190H300V165H470V190H760V150H1130V190H1440V206H0z"/><path fill="#0a5fe0" d="M0 206H300V181H470V206H760V166H1130V206H1440V250H0z"/>
+<path fill="#03266b" d="M300 181h22v69h-22zM760 166h26v84h-26zM0 236H1440v14H0z"/>
+<g fill="#ffe14a"><path d="m350 116 16 20-16 20-16-20zM420 116l16 20-16 20-16-20zM860 100l16 20-16 20-16-20zM940 100l16 20-16 20-16-20zM1020 100l16 20-16 20-16-20z"/></g>
+<g fill="#e0a800"><path d="m350 116 16 20-16 20zM420 116l16 20-16 20zM860 100l16 20-16 20zM940 100l16 20-16 20zM1020 100l16 20-16 20z"/></g></svg></section>
+<style>.game{background:var(--deep);color:#fff}.g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.g p{margin-top:16px}ol{list-style:none;margin:0;padding:0}li{display:flex;gap:16px;align-items:flex-start;padding:0 0 26px;position:relative}
+li::before{content:"";flex:none;width:26px;height:26px;transform:rotate(45deg) scale(.72);border:3px solid var(--cyan);background:var(--deep);z-index:1}
+li:not(:last-child)::after{content:"";position:absolute;left:12px;top:26px;bottom:0;width:3px;background:#2c56ad}
+li.ok::before{background:var(--cyan)}li.now::before{background:var(--sun);border-color:var(--sun)}li span{display:block;color:#cfe4ff}li h3{padding-top:1px}
+@media(max-width:700px){.g{grid-template-columns:minmax(0,1fr)}}</style>
+<section class="band game" id="juegos"><div class="in g"><div><h2>El primer juego está en camino</h2><p>Aquí saldrán su nombre, las capturas y el botón de Google Play cuando esté listo. Será gratis, con anuncios.</p></div>
+<ol><li class="ok"><div><h3>Estudio registrado</h3><span>Cuenta de desarrollador creada en Google Play.</span></div></li>
+<li class="now"><div><h3>Preparando el juego</h3><span>Ahora mismo: revisión y ajustes para Android.</span></div></li>
+<li><div><h3>Prueba con testers</h3><span>14 días con al menos 12 personas.</span></div></li>
+<li><div><h3>Lanzamiento en Google Play</h3><span>Abierto a todo el mundo.</span></div></li></ol></div></section>
+<style>.test{background:linear-gradient(171deg,#00dcff 0 55%,#00c8ff 55%)}.test ul{margin:16px 0 0;padding-left:20px}.test li{display:list-item;padding:4px 0}.test li::before,.test li::after{display:none}.test li::marker{color:var(--ink)}
+.box{background:#fff;padding:clamp(20px,3vw,32px);border-radius:10px}.addr{font-weight:600;font-size:clamp(17px,2.2vw,20px);overflow-wrap:anywhere;margin:14px 0}</style>
+<section class="band test" id="testers"><div class="in g"><div><h2>Juega antes que nadie</h2><p>Hacen falta al menos 12 personas para poder publicar. Solo tienes que:</p>
+<ul><li>Tener un móvil Android y una cuenta de Google.</li><li>Instalar el juego desde el enlace de prueba.</li><li>Seguir apuntado 14 días seguidos y contar qué falla.</li></ul></div>
+<div class="box"><h3>Apúntate por correo</h3><p>Escribe con el asunto «Tester» desde la cuenta de Gmail que usas en Google Play.</p><div class="addr">falicreativecontacto@gmail.com</div>
+<div class="acts"><button class="btn" id="copy" type="button">Copiar correo</button><a class="btn alt" style="background:var(--cyan)" href="mailto:falicreativecontacto@gmail.com?subject=Tester">Abrir correo</a></div></div></div></section>
+<section class="band" id="estudio"><div class="in g"><h2>Un estudio pequeño, a propósito</h2><div><p style="margin-top:0">Detrás de FaLiCreativeStudios hay una sola persona: idea, diseño y programación pasan por las mismas manos.</p><p>Por eso los juegos salen de uno en uno, y cada opinión que llega la lee quien los hace.</p></div></div></section>
+<section class="band game" id="contacto" style="border-bottom:1px solid #2c56ad"><div class="in"><h2>Contacto</h2><p style="margin-top:14px">Fallos, ideas, prensa o colaboraciones:</p><a class="addr" style="margin:0" href="mailto:falicreativecontacto@gmail.com">falicreativecontacto@gmail.com</a></div></section></main><footer><div class="in"><span>© 2026 FaLiCreativeStudios</span><a href="privacidad.html">Política de privacidad</a></div></footer>
+<script>{const b=document.getElementById('copy');b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('falicreativecontacto@gmail.com');b.textContent='Copiado'}catch{b.textContent='Selecciónalo y cópialo'}setTimeout(()=>b.textContent='Copiar correo',2500)})}</script></body></html>
