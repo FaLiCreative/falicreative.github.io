@@ -17,17 +17,17 @@ button:focus-visible{outline:3px solid #ffe14a;outline-offset:3px}
 #life svg{width:26px;height:16px}#life .no{opacity:.25}
 #over{position:fixed;inset:0;display:grid;place-items:center;padding:16px}
 #card{background:#fff;border-radius:12px;padding:clamp(20px,4vw,36px);max-width:460px;width:100%;text-align:center}
-#card p{margin:12px 0 20px}#card[hidden],#over[hidden]{display:none}
+#card p{margin:12px 0 20px}#card .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}.out{display:inline-flex;align-items:center;min-height:48px;padding:10px 24px;border-radius:6px;background:#e9f8ff;color:#041b4d;text-decoration:none;font:600 18px Barlow,sans-serif}.out:hover{background:#ffe14a}#hud .out{pointer-events:auto;font:600 16px Barlow,sans-serif;background:#041b4d;color:#fff;min-height:44px;padding:0 14px}#card[hidden],#over[hidden]{display:none}
 #pad{position:fixed;inset:auto 14px 18px;display:none;justify-content:space-between;pointer-events:none}
 #pad div{display:flex;gap:12px;align-items:flex-end}#pad button{pointer-events:auto;width:68px;height:68px;padding:0;border-radius:50%;background:#041b4dcc;font-size:15px;touch-action:none}
 #pad svg{width:28px;height:28px}#pad .big{width:82px;height:82px}
 @media(pointer:coarse){#pad{display:flex}.kb{display:none}}@media(pointer:fine){.tc{display:none}}
-@media(max-width:480px){#hud{inset:8px 8px auto;gap:5px}#hud>*{padding:0 8px;font-size:15px;gap:5px}#life svg{width:20px}#hud .sp{padding:0}#hud button{font-size:14px;padding:0 9px}}
+@media(max-width:480px){#quit{display:none!important}#hud{inset:8px 8px auto;gap:4px}#hud>*{padding:0 8px;font-size:15px;gap:5px}#life svg{width:20px}#hud .sp{padding:0}#hud button{font-size:14px;padding:0 7px}}
 </style></head><body>
 <canvas id="c" aria-label="Juego de plataformas"></canvas>
-<div id="hud"><div id="life"></div><div><svg width="16" height="22" viewBox="0 0 32 40"><path fill="#ffe14a" d="m16 0 16 20-16 20L0 20z"/></svg><span id="gems">0</span></div><div id="time">0:00</div><span class="sp"></span><button id="mute" type="button">Sonido</button><button id="pause" type="button">Pausa</button></div>
+<div id="hud"><div id="life"></div><div><svg width="16" height="22" viewBox="0 0 32 40"><path fill="#ffe14a" d="m16 0 16 20-16 20L0 20z"/></svg><span id="gems">0</span></div><div id="time">0:00</div><span class="sp"></span><button id="mute" type="button">Sonido</button><button id="pause" type="button">Pausa</button><a id="quit" class="out" aria-label="Salir" href="../index.html#juegos">Salir</a></div>
 <div id="pad"><div><button id="bl" aria-label="Izquierda"><svg viewBox="0 0 10 10"><path fill="#fff" d="M8 1v8L1 5z"/></svg></button><button id="br" aria-label="Derecha"><svg viewBox="0 0 10 10"><path fill="#fff" d="M2 1v8l7-4z"/></svg></button></div><div><button id="bb">Ladrar</button><button id="bj" class="big">Saltar</button></div></div>
-<div id="over"><div id="card"><h1 id="tt">3Dog</h1><p id="tx"><span class="kb">Flechas para correr, Espacio para saltar (dos veces en el aire) y X para ladrar.</span><span class="tc">Corre, salta dos veces seguidas en el aire y ladra a las aspiradoras.</span><br>Llega a la moneda gigante.</p><button id="go" type="button">Jugar</button></div></div>
+<div id="over"><div id="card"><h1 id="tt">3Dog</h1><p id="tx"><span class="kb">Flechas para correr, Espacio para saltar (dos veces en el aire) y X para ladrar.</span><span class="tc">Corre, salta dos veces seguidas en el aire y ladra a las aspiradoras.</span><br>Llega a la moneda gigante.</p><div class="row"><button id="go" type="button">Jugar</button><a class="out" href="../index.html#juegos">Salir</a></div></div></div>
 <script>{
 const $=i=>document.getElementById(i),cv=$('c'),g=cv.getContext('2d'),img=n=>{const i=new Image;i.src=n;return i};
 const dog=img('perro.png'),bark=img('ladrido.png'),medal=img('medalla.png'),coin=img('moneda.svg');
